@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>basic_01</title>
+
+    <!-- this mata is for security pperpuse for not access from 3rd party. 'unsafe-inline' is for access inline css , "ws" is for WebSocket connections
+      and self stands for app is allowed to talk to itself only , so in production no need to localhost ...   -->
+    <meta
+  http-equiv="Content-Security-Policy"
+  content="
+    default-src 'self';
+    script-src 'self';
+    style-src 'self' 'unsafe-inline';
+    img-src 'self' data: blob:;
+    font-src 'self';
+    connect-src 'self' http://localhost:1426 ws://localhost:*; 
+    
+    "
+    />
+
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/frontend/main.tsx"></script>
+  </body>
+</html>

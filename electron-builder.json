@@ -1,0 +1,16 @@
+{
+"appId": "com.mahir.mine",
+"files":["dist-electron","dist-react"],
+"extraResources":["dist-electron/preload.cjs","src/imaage/**"],
+"mac": {
+"target":"dmg"
+},
+"linux": {
+"target":["AppImage", "deb"],
+"category":"Utility"
+},
+"win": {
+"icon": "src/image/favicon2.ico",
+"target":["nsis"]
+}
+}
